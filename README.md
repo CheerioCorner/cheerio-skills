@@ -1,6 +1,6 @@
 # Cheerio Skills
 
-> 私有 agent skills 集合，可透過 `npx skills add` 安裝。這份 README 與 `~/.agents/skills` 保持鏡像同步——本機是 source of truth，改動請先改本機再同步過來，不要只改這裡。
+> 個人 agent skills 集合（這個 repo 是**公開**的，任何人都看得到，不要放私人資料），可透過 `npx skills add` 安裝。這份 README 與 `~/.agents/skills` 保持鏡像同步——本機是 source of truth，改動請先改本機再同步過來，不要只改這裡。
 
 ## 安裝
 
